@@ -9,12 +9,16 @@ Trabalho com **Eventos @ MedCof** e estou aprendendo programação, criando ferr
 
 ### 🌱 Estudando agora
 - HTML e CSS
+- JavaScript
 - Git e GitHub
-- Desenvolvimento com IA (Claude Code)
+- Desenvolvimento com IA (Claude Code e Cursor AI)
 - Inglês
 
 ### 🛠️ Ferramentas
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor_AI-000000?logo=cursor&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white)
