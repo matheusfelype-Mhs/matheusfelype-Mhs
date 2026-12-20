@@ -1,8 +1,8 @@
 ## Olá, eu sou o Matheus 👋
 
-Trabalho com **Eventos @ MedCof** e estou aprendendo programação, criando ferramentas que facilitam o dia a dia da equipe.
+Trabalho com Eventos e estou aprendendo programação, criando ferramentas que facilitam o dia a dia da equipe.
 
-*Hi! I'm Matheus. I work with events at MedCof and I'm learning to code.*
+*Hi! I'm Matheus. I work with events and I'm learning to code.*
 
 ### 🔭 No que estou trabalhando
 - [QRcode](https://github.com/matheusfelype-Mhs/QRcode): página de QR Code para eventos, com links de feedback e certificado ([ver online](https://matheusfelype-mhs.github.io/QRcode/))
