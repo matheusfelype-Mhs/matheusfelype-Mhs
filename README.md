@@ -1,16 +1,20 @@
-## Hi there 👋
+## Olá, eu sou o Matheus 👋
 
-<!--
-**matheusfelype-Mhs/matheusfelype-Mhs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Trabalho com **Eventos @ MedCof** e estou aprendendo programação, criando ferramentas que facilitam o dia a dia da equipe.
 
-Here are some ideas to get you started:
+*Hi! I'm Matheus. I work with events at MedCof and I'm learning to code.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 No que estou trabalhando
+- [QRcode](https://github.com/matheusfelype-Mhs/QRcode): página de QR Code para eventos, com links de feedback e certificado ([ver online](https://matheusfelype-mhs.github.io/QRcode/))
+
+### 🌱 Estudando agora
+- HTML e CSS
+- Git e GitHub
+- Desenvolvimento com IA (Claude Code)
+- Inglês
+
+### 🛠️ Ferramentas
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
