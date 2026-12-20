@@ -6,7 +6,7 @@ Trabalho com **Eventos @ MedCof** e estou aprendendo programação, criando ferr
 
 ### 🔭 No que estou trabalhando
 - [QRcode](https://github.com/matheusfelype-Mhs/QRcode): página de QR Code para eventos, com links de feedback e certificado ([ver online](https://matheusfelype-mhs.github.io/QRcode/))
-- **Controle de estoque** *(em desenvolvimento)*: app para registrar materiais com foto, nome, quantidade e descrição, salvando data e hora em um relatório pesquisável
+- [Controle de estoque](https://github.com/matheusfelype-Mhs/controle-de-estoque) *(em desenvolvimento)*: app para registrar materiais com foto, nome, quantidade e descrição, salvando data e hora em um relatório pesquisável ([ver online](https://matheusfelype-mhs.github.io/controle-de-estoque/))
 
 ### 🌱 Estudando agora
 - HTML e CSS
